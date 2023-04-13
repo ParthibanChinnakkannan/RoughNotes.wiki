@@ -12,9 +12,12 @@ https://github.com/akullpp/awesome-java
 Java 
    CRUD operation of a Patient details
       REST API Level-1 (https://martinfowler.com/articles/richardsonMaturityModel.html)
+      API Error Handling
+      JUNIT Testcases
       MYSQL (ORM - Spring JPA(hibernate))
       Logging 
       SWAGGER
+      POSTMAN Project to test the API
 
 
     SECURERESTAPI (https://roadmap.sh/best-practices/api-security)
