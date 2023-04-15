@@ -29,7 +29,11 @@ User roles (
    ) 
 List of Patients 
 CRUD operation on patients
-Selinium Automation testing
+Selenium Automation testing
+
+
+SMSE Integration
+Bar code/QR code reader Integration
 
 
    https://roadmap.sh/spring-boot
