@@ -31,9 +31,10 @@ CRUD operation on patients
 Selenium Automation testing
 
 
-SMSE Integration
+SMS, WhatsApp Integration for messaging
 Bar code/QR code reader & generator Integration
-Elastic search ... 
+Elastic search ...
+
 
    https://roadmap.sh/spring-boot
    https://www.geeksforgeeks.org/http-headers/
