@@ -33,8 +33,8 @@ Selenium Automation testing
 
 
 SMSE Integration
-Bar code/QR code reader Integration
-
+Bar code/QR code reader & generator Integration
+Elastic search ... 
 
    https://roadmap.sh/spring-boot
    https://www.geeksforgeeks.org/http-headers/
