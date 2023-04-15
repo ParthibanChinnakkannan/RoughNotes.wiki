@@ -6,8 +6,7 @@ https://github.com/kamranahmedse/developer-roadmap
 https://github.com/akullpp/awesome-java
 
    <<<   Project Structure   >>> 
-Java 
-   CRUD operation of a Patient details
+Patient Service - CRUD
       REST API Level-1 (https://martinfowler.com/articles/richardsonMaturityModel.html)
       API Error Handling
       JUNIT Testcases
@@ -16,7 +15,7 @@ Java
       SWAGGER
       POSTMAN Project to test the API
 
-    SECURERESTAPI (https://roadmap.sh/best-practices/api-security)
+    SECUREREST-API (https://roadmap.sh/best-practices/api-security)
       Basic authentication - https://www.baeldung.com/spring-security-basic-authentication
            JWT  &  OAUTH 2.0 
 
