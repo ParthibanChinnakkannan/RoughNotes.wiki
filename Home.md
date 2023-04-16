@@ -5,8 +5,12 @@ Good Repos:
 https://github.com/kamranahmedse/developer-roadmap
 https://github.com/akullpp/awesome-java
 
-   <<<   Project Structure   >>> 
-Patient Service - CRUD
+
+
+
+   <<<<<<   Project Structure   >>>>>> 
+
+   Patient Service - CRUD
       REST API Level-1 (https://martinfowler.com/articles/richardsonMaturityModel.html)
              400 - Bad request ; 403 - Forbidden ; 200 - OK ; 500 - Internal Server Error ; 
       API Error Handling
